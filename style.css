@@ -1,0 +1,98 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:serif;
+}
+.container{
+    width: 100%;
+    min-height: 100vh;
+    background:linear-gradient(135deg,#153677,#4e085f);
+    padding: 10px;
+    
+}
+.todo-app{
+    width:100% ;
+    max-width: 540px;
+    background-color: white;
+    padding: 10px;
+    margin: 40px auto;
+     
+    
+}
+.todo-app h1{
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+
+}
+.todo-app h1 img{
+    width: 50px;
+    margin-left: 10px;
+}
+.row{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background:#edeef0;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 1px 10px;
+}
+ input{
+    margin: 5px;
+    padding: 5px;
+    flex:1;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 20px;
+}
+ button{
+   border: none;
+   outline: none;
+   padding: 10px 15px;
+   background: #fff;
+   border-radius: 10px;
+   font-size: 20px;
+   margin: 3px 0px;
+   cursor: pointer;
+   
+
+}
+ul li{
+    list-style: none;
+    padding: 10px;
+    margin:5px 40px;
+    user-select: none;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+}
+ul li::before{
+    content: '';
+    height: 15px;
+    width: 15px;
+    position: absolute;
+    background-image: url(/image/undone.png);
+    border-radius: 50%;
+    background-size: cover;
+    background-position: center;
+    top: 12px;
+    left: -8px;
+}
+ul li.checked{
+  
+    color: #555;
+}
+ul li.checked::before{
+    background-image: url(/image/done.png);
+}
+ul li span{
+  
+    font-size: 20px;
+    
+}
+
+
+
